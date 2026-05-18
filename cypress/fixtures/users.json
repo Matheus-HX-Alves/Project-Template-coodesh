@@ -1,0 +1,27 @@
+{
+  "standard": {
+    "password": "secret_sauce",
+    "email": "standard_user_coodesh@example.com"
+  },
+  "signup": {
+    "default": {
+      "firstName": "Matheus",
+      "lastName": "Alves",
+      "company": "Coodesh",
+      "address": "123 Main St",
+      "address2": "Suite 10",
+      "country": "Canada",
+      "city": "Toronto",
+      "state": "Ontario",
+      "zipCode": "10000",
+      "mobilePhone": "11999999999",
+      "username": "matheus_user",
+      "emailPrefix": "matheus.user",
+      "title": "1",
+      "password": "Password123!",
+      "dayBirth": "10",
+      "monthBirth": "5",
+      "yearBirth": "1995"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "coodesh-cypress-pom",
+  "version": "1.0.0",
+  "description": "Projeto de automacao Cypress com arquitetura Page Object Model, Clean Code e boas praticas.",
+  "private": true,
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "keywords": [
+    "cypress",
+    "e2e",
+    "page-object-model",
+    "automation",
+    "qa"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.27.0",
+    "cypress": "^14.3.3",
+    "eslint": "^9.27.0",
+    "eslint-plugin-cypress": "^4.3.0",
+    "globals": "^15.15.0"
+  }
+}
